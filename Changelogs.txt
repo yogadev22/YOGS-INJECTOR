@@ -1,0 +1,15 @@
+• 24-07-2026
+  - Add smart target
+  - Add aim distance
+  - Fix blacklist
+  
+• 28-06-2026
+  - Add watermark
+  - Change encryption
+  
+• 27-06-2026
+  - Remove fly hack
+  - Add aimbot
+  - Add aim magnet
+  - Add teleport mark
+  - Add unlock 144 fps
