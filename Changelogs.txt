@@ -1,8 +1,8 @@
 • 24-07-2026
   - Add smart target
   - Add aim distance
-  - Fix blacklist
   - Fix wukong and orion not show
+  - Fix blacklist
   
 • 28-06-2026
   - Add watermark
